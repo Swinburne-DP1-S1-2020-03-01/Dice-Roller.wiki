@@ -9,7 +9,8 @@
 * In this report, we discuss about the required elements to create the wiki document for the **Dice Roller** game.
 
 ## Extensions and bug fixes 
-1. Add the total value of dice number to be a score
+1. Add the total value of dice number to be a score (Lachlan)
 2. Have the option to roll two dices
 3. Play a game mode that gives you five turns to see what score you can get
 4. A special 8 sided die can be chosen
+5. Add a way to reset the score (Lachlan)
