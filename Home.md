@@ -14,3 +14,4 @@
 3. Play a game mode that gives you five turns to see what score you can get
 4. A special 8 sided die can be chosen
 5. Add a way to reset the score (Lachlan)
+6. Play against the computer (Rafael)
