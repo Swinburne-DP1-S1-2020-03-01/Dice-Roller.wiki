@@ -15,4 +15,4 @@
 4. A special 8 sided die can be chosen
 5. Add a way to reset the score (Lachlan)
 6. Play against the computer (Rafael)
-7. Add a mode so that two players could play at the same time, determine the number of turns beforehand, and after this, who has a higher total score will win the game. (Chuong)
+7. Add high ranking scores (Chuong)
