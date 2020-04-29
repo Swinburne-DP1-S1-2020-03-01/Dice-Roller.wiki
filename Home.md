@@ -16,3 +16,4 @@
 5. Add a way to reset the score (Lachlan)
 6. Play against the computer (Rafael)
 7. Add high ranking scores (Chuong)
+8. Have error handling features (Rafael)
