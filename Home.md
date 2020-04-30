@@ -9,6 +9,8 @@
 * In this report, we discuss about the required elements to create the wiki document for the **Dice Roller** game.
 
 ## Extensions and bug fixes 
+### Bugs
+### Extensions
 |N0 | Extension ideas| Assignees |
 |:--|:---------------|:---------:|
 | 1 | Add the total value of dice number to be a score | Lachlan |
