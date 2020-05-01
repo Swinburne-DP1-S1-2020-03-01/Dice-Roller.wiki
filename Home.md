@@ -10,6 +10,7 @@
 
 ## Extensions and bug fixes 
 ### Bugs
+No bugs were found in the porgram
 ### Extensions
 |N0 | Extension ideas| Assignees |
 |:--|:---------------|:---------:|
