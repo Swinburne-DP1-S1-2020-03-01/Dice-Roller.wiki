@@ -15,8 +15,8 @@ No bugs were found in the program
 |N0 | Extension ideas| Assignees |
 |:--|:---------------|:---------:|
 | 1 | Add the total value of dice number to be a score | Lachlan |
-| 2 | Have the option to roll n dices | Chuong |
-| 3 | Play a game mode that gives you five turns to see what score you can get | Jack |
+| 2 | Have the option to roll n dices (maximum three) | Chuong |
+| 3 | Play a game mode that gives you three turns to see what score you can get | Jack |
 | 4 | A special 8 sided die can be chosen | Jack |
 | 5 | Add a way to reset the score  | Lachlan |
 | 6 | Play against the computer | Rafael |
